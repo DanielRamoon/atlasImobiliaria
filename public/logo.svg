@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 40" fill="none" aria-hidden="true">
+  <path d="M8 32V12l16-8 16 8v20" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+  <path d="M18 32V20h12v12" stroke="currentColor" stroke-width="1.75" stroke-linejoin="round"/>
+  <circle cx="24" cy="14" r="1.5" fill="currentColor"/>
+  <text x="48" y="18" font-family="Georgia, serif" font-size="14" letter-spacing="0.08em" fill="currentColor">ATLAS</text>
+  <text x="48" y="32" font-family="Georgia, serif" font-size="8" letter-spacing="0.2em" fill="currentColor">IMOBILIÁRIA</text>
+</svg>
